@@ -103,14 +103,15 @@ input, button{
   background-size: cover;
   background-position: bottom;
   padding-top: 5px;
+  padding-bottom: 10px;
   text-align: center;
 }
 .hero ul li{
-  font-size: 5.8vw;
-  line-height: 1.3;
-  padding: 2px 0 5px;
+  font-size: 6vw;
+  line-height: 1.5;
+  padding: 5px 0 10px;
   color: #fff;
-  margin: 0 auto 5px;
+  margin: 5 auto 7px;
 }
 .hero ul li:nth-child(odd){
   background: linear-gradient( #D7D7D7 , #FFFFFF);
@@ -163,6 +164,8 @@ input, button{
 }
 .results .top_sec{
   rotate: -4deg;
+  width: max-content;
+  margin: 0 auto;
 }
 .results .top_sec h3{
   color: #222222;
